@@ -1,0 +1,22 @@
+{
+    "response": [
+        {
+            "maintainer": "abheedevta",
+            "oem": "Google",
+            "device": "husky",
+            "filename": "MistOS-5.2-Stable-17.0-GAPPS-20261230-0945-husky-UNOFFICIAL.zip",
+            "download": "https://sourceforge.net/projects/mistos-husky/files/Android17/Husky/MistOS-5.2-Stable-17.0-GAPPS-20261230-0945-husky-UNOFFICIAL.zip/download",
+            "timestamp": 1798603970,
+            "md5": "a4244875dd12109d3c2f479f6ddfba80",
+            "sha256": "7553ed8d8c3b5b0bbbe08d6c6bca787dcb1c887ca580ff9d6932edda4ee0851c",
+            "size": 3013871150,
+            "version": "5.2-Stable",
+            "buildtype": "GAPPS",
+            "forum": "",
+            "recovery": "",
+            "paypal": "",
+            "telegram": "",
+            "upi": ""
+        }
+    ]
+}
